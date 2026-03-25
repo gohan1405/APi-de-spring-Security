@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: Server Authorization
+  profiles:
+    active: taco
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+server:
+  port: 9000
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
+        web: DEBUG
